@@ -128,6 +128,8 @@ on the English name.
      - IsiXhosa
    * - Yiddish
      - ייִדיש
+   * - Yoruba
+     - Yorùbá
    * - Zulu
      - IsiZulu
    * - Nepali
